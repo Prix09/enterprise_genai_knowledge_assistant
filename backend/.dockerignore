@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Git
+.git/
+.gitignore
+
+# Node / frontend leftovers
+node_modules/
+
+# Data & runtime files
+uploads/
+db/
+
+# OS files
+.DS_Store
+Thumbs.db
